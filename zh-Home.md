@@ -6,7 +6,7 @@
 
 ## 这个模组做什么
 
-Unsuspicious Block 为 Minecraft 的考古内容增加了更完整的探索工具和记录方式。你可以扫描可疑方块、快速取出已经确认的战利品，并在考古笔记中整理发现过的战利品表、物品、条件和位置。
+Unsuspicious Block 为 Minecraft 的考古内容增加了更完整的探索工具和记录方式。你可以扫描可疑方块、快速取出已经确认的战利品，并在考古笔记中整理发现过的物品、来源、获取条件和位置。
 
 ## 主要内容
 
@@ -30,6 +30,7 @@ Unsuspicious Block 为 Minecraft 的考古内容增加了更完整的探索工�
 7. [标本箱](zh-Specimen-Box)
 8. [纹饰陶轮台](zh-Pottery-Wheel)
 9. [不可疑方块](zh-Unsuspicious-Blocks)
+10. [咕噜荆芥](zh-Purrmint)
 
 ## 支持环境
 

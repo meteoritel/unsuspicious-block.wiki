@@ -28,9 +28,9 @@
 - **REI / EMI**：可用于查看普通配方；本模组不强制依赖它们。
 - **Jade**：查看已经扫描出的可疑方块战利品。
 - **Trinkets**（Fabric）或 **Curios**（NeoForge）：为考古笔记、猫之瞳和标本箱提供饰品栏位置。
-- **Artifacts**：让标本箱代理兼容饰品的效果。
+- **Artifacts**：让放在标本箱中的兼容饰品继续生效。
 - **Lootr**：NeoForge 构建提供可选兼容。
 
 ## 更新或更换加载器
 
-更换 Fabric 与 NeoForge 时，请保留世界备份。两端的配置文件位置和可选联动方式不同，不要把一种加载器的配置文件直接复制到另一种加载器中。
+更换 Fabric 与 NeoForge 时，请保留世界备份。考古笔记的「世界规则」随存档保存在 `serverconfig/unsuspiciousblock-loot-tracking.json`；从旧版升级时先用原 Loader 打开世界以导入旧配置。全局配置和可选联动由各 Loader 管理。

@@ -6,7 +6,7 @@
 
 ## What this mod does
 
-Unsuspicious Block adds more complete exploration tools and documentation systems to Minecraft archaeology. You can scan suspicious blocks, quickly retrieve identified loot, and organize discovered loot tables, items, conditions, and locations in the archaeology journal.
+Unsuspicious Block adds exploration tools and a discovery journal to Minecraft archaeology. You can scan suspicious blocks, quickly retrieve identified loot, and organize your finds, their sources, conditions, and locations in the Archaeology Journal.
 
 ## Features
 
@@ -30,6 +30,7 @@ Unsuspicious Block adds more complete exploration tools and documentation system
 7. [Specimen Box](en-Specimen-Box)
 8. [Pottery Wheel](en-Pottery-Wheel)
 9. [Unsuspicious Blocks](en-Unsuspicious-Blocks)
+10. [Purrmint](en-Purrmint)
 
 ## Supported Environments
 

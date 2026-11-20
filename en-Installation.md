@@ -28,9 +28,9 @@ The following mods are not required to run this mod:
 - **REI / EMI**: Can be used to view regular recipes; this mod does not hard-depend on them.
 - **Jade**: View the loot already scanned from suspicious blocks.
 - **Trinkets** (Fabric) or **Curios** (NeoForge): Provide accessory slots for the Archaeology Journal, Eye of Cat, and Specimen Box.
-- **Artifacts**: Lets the Specimen Box proxy the effects of compatible artifacts.
+- **Artifacts**: Lets compatible artifacts keep working while stored in the Specimen Box.
 - **Lootr**: Optional compatibility provided by the NeoForge build.
 
 ## Updating or Switching Loaders
 
-When switching between Fabric and NeoForge, keep a backup of your world. Config file locations and optional integrations differ between the two sides; do not copy config files from one loader directly into the other.
+Keep a world backup when switching between Fabric and NeoForge. The Archaeology Journal’s world rules travel with the save in `serverconfig/unsuspiciousblock-loot-tracking.json`. When upgrading from an older version, open the world with its original loader first to import its settings. Each loader manages its own global settings and optional integrations.
